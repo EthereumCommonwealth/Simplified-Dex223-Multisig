@@ -1,5 +1,9 @@
 # Simplified Multisig
 
+> **Retired. Do not deploy this contract or send funds to it.**
+>
+> DEX223 uses a [Safe](https://github.com/safe-global/safe-smart-account) (version 1.4.1, 3 of 4 owners) for its protocol contracts instead. This code is not maintained and stays here for reference only. The deployed instance below is not in use.
+
 Base version: https://github.com/EthereumCommonwealth/Callisto-Lords-Multisig/blob/main/Callisto_Multisig.sol
 
 This is a simple multisig smart-contract.
